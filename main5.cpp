@@ -32,3 +32,29 @@ void printPostOrder(TreeNode* root) {
     printPostOrder(root->right);
     std::cout << root->value << " ";
 }
+
+
+int main() {
+    TreeNode* root = createNode(1);
+    root->left = createNode(2);
+    root->right = createNode(3);
+    root->left->left = createNode(4);
+    root->left->right = createNode(5);
+
+    std::cout << "Прямой обход (Pre-order): ";
+    printPreOrder(root);
+    std::cout << "\n";
+
+    std::cout << "Обратный обход (Post-order): ";
+    printPostOrder(root);
+    std::cout << "\n";
+
+    // Освобождение памяти
+    delete root->left->left;
+    delete root->left->right;
+    delete root->left;
+    delete root->right;
+    delete root;
+
+    return 0;
+}
