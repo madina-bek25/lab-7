@@ -1,4 +1,5 @@
 #include <iostream>
+#include <windows.h>
 
 struct TreeNode {
     int value;
@@ -35,6 +36,8 @@ void printPostOrder(TreeNode* root) {
 
 
 int main() {
+    SetConsoleOutputCP(65001);
+    
     TreeNode* root = createNode(1);
     root->left = createNode(2);
     root->right = createNode(3);
