@@ -14,3 +14,21 @@ TreeNode* createNode(int val) {
     newNode->right = nullptr;
     return newNode;
 }
+
+// Рекурсивный прямой обход 
+void printPreOrder(TreeNode* root) {
+    if (root == nullptr) return; 
+    
+    std::cout << root->value << " ";
+    printPreOrder(root->left); 
+    printPreOrder(root->right);
+}
+
+// Рекурсивный обратный обход 
+void printPostOrder(TreeNode* root) {
+    if (root == nullptr) return;
+    
+    printPostOrder(root->left);
+    printPostOrder(root->right);
+    std::cout << root->value << " ";
+}
