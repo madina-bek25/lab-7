@@ -1,6 +1,6 @@
 #include "array_utils.h"
 
-void sort_array(std::vector<int>& arr) {
+void sortArray(std::vector<int>& arr) {
     int n = arr.size();
     for (int i = 0; i < n-1; ++i) {
         for (int j = 0; j < n - i - 1; ++j) {
@@ -13,7 +13,7 @@ void sort_array(std::vector<int>& arr) {
     }
 }
 
-int search_element(const std::vector<int>& arr, int target) {
+int searchElement(const std::vector<int>& arr, int target) {
     for (int i = 0; i < arr.size(); ++i) {
         if (arr[i] == target) {
             return i;
