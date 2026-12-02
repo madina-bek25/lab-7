@@ -21,3 +21,13 @@ int search_element(const std::vector<int>& arr, int target) {
     }
     return -1;
 }
+
+std::vector<int> filterArray(const std::vector<int>& arr, int threshold) {
+    std::vector<int> result;
+    for (int num : arr) {
+        if (num > threshold) {
+            result.push_back(num);
+        }
+    }
+    return result;
+}
